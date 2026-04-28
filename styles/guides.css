@@ -1,0 +1,27 @@
+.navbar {
+  background-color: #9370db !important;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: 0 2px 20px #9370db;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+}
+.navsection {
+  gap: 60px;   
+}
+.navbar-brand{
+font-size: 50px;
+}
+.container{
+
+ display: flex;
+ justify-content: space-evenly;
+ gap: 100px;
+}
+.nav-link{
+}
+.btn{
+  border:1px solid #ffffff;
+  color: #ffffff;
+}

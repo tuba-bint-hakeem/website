@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Liberty Travel Guides – 20 Selectable Cards</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/styles/guides.css">
+</head>
+<body>
+    
+
+ <nav class="navbar navbar-expand-lg bg-body-tertiary py-3">
+
+    <div class="container-fluid">
+      <div class="container">
+      <a class="navbar-brand" href="#">LIBERTY<sub>.travels</sub></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/pages/about.html">About Us</a>
+          </li>
+         <li class="nav-item">
+            <a class="nav-link" href="#">contact Us</a>
+          </li>
+
+      
+  
+         
+          <li class="nav-item">
+            <div class="login"></div>
+            <a class="nav-link" aria-current="page" href="/pages/login.html">Login</a>
+         </li>
+             
+          
+        </ul>
+     
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+
+<style>
+.navbar {
+  background-color: #9370db !important;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: 0 2px 20px #9370db;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1;
+}
+.navsection {
+  gap: 60px;   
+}
+.navbar-brand{
+font-size: 50px;
+}
+.container{
+
+ display: flex;
+ justify-content: space-evenly;
+ gap: 100px;
+}
+.nav-link{
+}
+.btn{
+  border:1px solid #ffffff;
+  color: #ffffff;
+}
+
+   </style>
+  <style>
+    :root {
+      --bg: #ffffff;            /* background white */
+      --card: #fdfdfd;          /* card background */
+      --text: #222222;          /* dark text */
+      --muted: #555555;         /* muted text */
+      --accent: #9370db;        /* purple accent */
+      --accent-strong: #7a5ec0; /* stronger purple */
+      --ring: rgba(147, 112, 219, 0.35);
+      --selected: #9370db;
+      --card-border: rgba(0,0,0,0.1);
+      --shadow: 0 6px 12px rgba(0,0,0,0.08), 0 3px 6px rgba(0,0,0,0.06);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 3.5vw, 44px);
+      letter-spacing: 0.2px;
+      margin: 0;
+      line-height: 1.1;
+      color: var(--accent-strong);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: clamp(14px, 2vw, 16px);
+      max-width: 70ch;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(1, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 880px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1160px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 16px 16px 62px; /* bottom room for button */
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+      isolation: isolate;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0,0,0,0.2);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+    }
+
+    .title {
+      font-weight: 700;
+      font-size: 18px;
+      margin: 0 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .badge {
+      font-size: 10px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      background: rgba(147, 112, 219, 0.1);
+      border: 1px solid rgba(147, 112, 219, 0.35);
+      color: var(--accent-strong);
+      padding: 4px 6px;
+      border-radius: 999px;
+    }
+
+    .desc { color: var(--muted); font-size: 14px; line-height: 1.45; margin: 0; }
+
+    .actions {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 12px;
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .select {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 0;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-weight: 600;
+      background: var(--accent);
+      color: #fff;
+      cursor: pointer;
+      box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15), 0 4px 12px rgba(147,112,219,0.3);
+      transition: transform 120ms ease, box-shadow 120ms ease, background 200ms ease;
+    }
+    .select:hover { transform: translateY(-1px); }
+    .select:active { transform: translateY(0); box-shadow: inset 0 2px 0 rgba(0,0,0,0.25); }
+
+    .selected {
+      background: var(--accent-strong);
+      color: #fff;
+    }
+
+    .counter { font-size: 12px; color: var(--muted); }
+
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Liberty Travel Guides</h1>
+      <p class="subtitle">20 bite‑size destination guides from Liberty. Tap <strong>Select</strong> on the ones you want to explore later.</p>
+      <div class="counter" id="counter" aria-live="polite">0 selected</div>
+    </header>
+
+    <section class="grid" id="cards" aria-label="Travel guides list">
+    
+    </section>  
+
+   
+  </div>
+
+
+  <script>
+    const guides = [
+      { name: "Kyoto, Japan", tag: "Culture", desc: "Zen temples, geisha districts, and maple‑lined lanes perfect for strolling." },
+      { name: "Reykjavík, Iceland", tag: "Nature", desc: "Hot springs, Northern Lights, and dramatic lava landscapes near the city." },
+      { name: "Cinque Terre, Italy", tag: "Coast", desc: "Colorful cliffside villages linked by scenic seaside hiking paths." },
+      { name: "Queenstown, New Zealand", tag: "Adventure", desc: "Bungee, jet boating, alpine hikes, and wine by Lake Wakatipu." },
+      { name: "Cusco & Machu Picchu, Peru", tag: "History", desc: "Inca heritage, Andean cuisine, and the legendary citadel in the clouds." },
+      { name: "Paris, France", tag: "City", desc: "Cafés, art museums, and elegant boulevards from the Seine to Montmartre." },
+      { name: "Petra, Jordan", tag: "Ancient", desc: "Rose‑red canyons reveal rock‑cut tombs and the iconic Treasury façade." },
+      { name: "Banff, Canada", tag: "Mountains", desc: "Turquoise lakes, glacier‑carved peaks, and wildlife on scenic byways." },
+      { name: "Marrakesh, Morocco", tag: "Markets", desc: "Spice‑scented souks, riad courtyards, and Atlas Mountain day trips." },
+      { name: "Bali, Indonesia", tag: "Islands", desc: "Terraced rice fields, surf beaches, and temple ceremonies at sunset." },
+      { name: "Santorini, Greece", tag: "Islands", desc: "Whitewashed villages, caldera views, and boat trips to volcanic islets." },
+      { name: "New York City, USA", tag: "City", desc: "Skylines, Broadway shows, and world‑class museums in buzzing boroughs." },
+      { name: "Cape Town, South Africa", tag: "Coast", desc: "Table Mountain hikes, penguin beaches, and vineyards nearby." },
+      { name: "Phuket, Thailand", tag: "Beach", desc: "Island‑hopping, Thai street food, and emerald bays for snorkeling." },
+      { name: "Dubai, UAE", tag: "Modern", desc: "Sky‑high towers, desert safaris, and mega‑malls with global dining." },
+      { name: "Prague, Czechia", tag: "Old Town", desc: "Gothic spires, cobblestones, and river views from Charles Bridge." },
+      { name: "Istanbul, Türkiye", tag: "Crossroads", desc: "Mosques and markets straddling Europe and Asia on the Bosphorus." },
+      { name: "Amalfi Coast, Italy", tag: "Coast", desc: "Cliff roads, lemon groves, and pastel towns above sparkling seas." },
+      { name: "Seoul, South Korea", tag: "City", desc: "Palaces, K‑culture neighborhoods, and late‑night food streets." },
+      { name: "Swiss Alps, Switzerland", tag: "Mountains", desc: "Cable cars, alpine meadows, and scenic trains through dramatic peaks." }
+
+      
+    ];
+
+    const container = document.getElementById('cards');
+
+    guides.forEach((g, idx) => {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.setAttribute('tabindex', '0');
+      card.setAttribute('role', 'group');
+      card.setAttribute('aria-labelledby', `title-${idx}`);
+
+      card.innerHTML = `
+        <h2 id="title-${idx}" class="title">${g.name} <span class="badge">${g.tag}</span></h2>
+        <p class="desc">${g.desc}</p>
+        <div class="actions">
+          <button class="select" aria-pressed="false" aria-label="Select ${g.name}">Select</button>
+          <span class="counter">Guide #${String(idx+1).padStart(2,'0')}</span>
+        </div>
+      `;
+
+      const btn = card.querySelector('.select');
+      btn.addEventListener('click', () => toggleSelect(btn));
+      btn.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleSelect(btn); } });
+
+      container.appendChild(card);
+    });
+
+    function toggleSelect(button) {
+      const selected = button.classList.toggle('selected');
+      button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+      button.textContent = selected ? 'Selected' : 'Select';
+      updateCounter();
+    }
+
+    function updateCounter() {
+      const count = document.querySelectorAll('.select.selected').length;
+      const counter = document.getElementById('counter');
+      counter.textContent = `${count} selected`;
+    }
+
+</script>
+
+<!-- Next Button Code Only -->
+<style>
+  :root {
+    --accent: #9370db;
+    --accent-strong: #7a5ec0;
+  }
+
+  .next-btn {
+    display: block;
+    margin: 0 auto;
+    appearance: none;
+    border: 0;
+    border-radius: 999px;
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 16px;
+    background: var(--accent);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15), 0 4px 12px rgba(147,112,219,0.3);
+    transition: transform 120ms ease, box-shadow 120ms ease, background 200ms ease;
+  }
+  .next-btn:hover { background: var(--accent-strong); transform: translateY(-2px); }
+  .next-btn:active { transform: translateY(0); box-shadow: inset 0 2px 0 rgba(0,0,0,0.25); }
+</style>
+
+<button class="next-btn" onclick="window.location.href='pay.html'">Next →</button>
+
+
+<!-- ===== Footer Start ===== -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-section">
+      <h4>LIBERTY</h4>
+      <p>Explore the world with us. Your adventure starts here.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Reviews</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: info@liberty.com</p>
+      <p>Phone: +123 456 7890</p>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <a href="/pages/facbook.html"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="/pages/insta.html"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 LIBERTY. All Rights Reserved.</p>
+  </div>
+</footer>
+<!-- ===== Footer End ===== -->
+
+<!-- Load Font Awesome -->
+<script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+<!-- If you don’t have a kit, use this CDN instead -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  /* Footer Base */
+  .footer {
+    background: #7b4eb0;
+    color: #fff;
+    padding: 40px 20px 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .footer-section {
+    flex: 1 1 200px;
+    min-width: 200px;
+  }
+
+  .footer h4 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .footer p,
+  .footer a,
+  .footer li {
+    font-size: 14px;
+    color: #eee;
+    text-decoration: none;
+    list-style: none;
+    margin: 5px 0;
+  }
+
+  .footer a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+  }
+
+  /* Social links */
+  .social-links a {
+    margin-right: 15px;
+    font-size: 20px;
+    display: inline-block;
+    transition: transform 0.3s, color 0.3s;
+    color: #fff;
+  }
+
+  .social-links a:hover {
+    transform: scale(1.2);
+    color: #ffd700;
+  }
+
+  /* Footer bottom */
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+    font-size: 13px;
+  }
+
+  /* Responsive for mobile */
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      text-align: center;
+    }
+    .social-links {
+      margin-top: 10px;
+    }
+  }
+</style>
+</style>
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+    </body>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Agent Booking Form</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+ 
+  <link rel="stylesheet" href="../styles/booking.css" />
+</head>
+<body>
+
+ <nav class="navbar navbar-expand-lg bg-body-tertiary py-3">
+
+    <div class="container-fluid">
+      <div class="container">
+      <a class="navbar-brand" href="#">LIBERTY<sub>.travels</sub></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link " aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/pages/about.html">About Us</a>
+          </li>
+         <li class="nav-item">
+            <a class="nav-link" href="#">contact Us</a>
+          </li>
+
+      
+  
+         
+          <li class="nav-item">
+            <div class="login"></div>
+            <a class="nav-link" aria-current="page" href="/pages/login.html">Login</a>
+         </li>
+             
+          
+        </ul>
+     
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Booking Form -->
+  <h1 class="booking-title">Travel Agent Booking Form</h1>
+
+  <form class="booking-form">
+    <h3 class="booking-subtitle">Client Information</h3>
+    <label>Full Name:
+      <input type="text" name="fullname" required>
+    </label>
+
+    <label>Phone Number:
+      <input type="tel" name="phone" required>
+    </label>
+
+    <label>Email Address:
+      <input type="email" name="email" required>
+    </label>
+
+    <h3 class="booking-subtitle">Travel Plans</h3>
+    <label>Destination Country:
+      <input type="text" name="destination" required>
+    </label>
+    <label>Departure Date:
+      <input type="date" name="departure" required>
+    </label>
+    <label>Return Date:
+      <input type="date" name="return">
+    </label>
+
+    <h3 class="booking-subtitle">Travel Preferences</h3>
+    <label>Airline Preference:
+      <input type="text" name="airline">
+    </label>
+    <label>Class of Travel:</label>
+    <div class="booking-options">
+      <input type="radio" name="class" value="Economy"> Economy <br>
+      <input type="radio" name="class" value="Business"> Business <br>
+      <input type="radio" name="class" value="First Class"> First Class
+    </div>
+
+    <h3 class="booking-subtitle">Accommodation Details</h3>
+    <label>Hotel Name:
+      <input type="text" name="hotel">
+    </label>
+    <label>Room Type:</label>
+    <div class="booking-options">
+      <input type="radio" name="room" value="Single"> Single <br>
+      <input type="radio" name="room" value="Double"> Double <br>
+      <input type="radio" name="room" value="Suite"> Suite
+    </div>
+
+    <h3 class="booking-subtitle">Special Services</h3>
+    <textarea name="special" rows="4" placeholder="Enter any special requests..."></textarea>
+
+    <a type="submit" class="booking-btn" href="/pages/guides.html">NEXT</a>
+  </form>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+</html>

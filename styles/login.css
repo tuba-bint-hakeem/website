@@ -1,0 +1,129 @@
+
+
+.navbar {
+  background-color: #9370db !important;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: 0 2px 20px #9370db;
+  position:fixed;
+  top:0;
+  width: 100% !important;
+  z-index: 1;
+}
+
+.navsection {
+  gap: 60px;   
+
+}
+.navbar-brand{
+font-size: 50px;
+color: #ffffff;
+
+}
+
+sub{
+  font-size: 30px;
+}
+
+.container{
+
+ display: flex;
+ justify-content: space-evenly;
+ gap: 100px;
+}
+.nav-link{
+color: #ffffff;
+}
+
+.btn{
+  border:1px solid #ffffff;
+  color: #ffffff;
+}
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.travel-login-box {
+  margin-top: 200px;
+  background: #fff;
+  padding: 40px;
+
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.travel-login-box h2 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #9370db;
+}
+
+.travel-login-box p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.login-input:focus {
+  border-color: #9370db;
+  box-shadow: 0 0 5px #9370db;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #9370db;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #7a5acd;
+}
+
+.login-footer {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-footer a {
+  color: #9370db;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
